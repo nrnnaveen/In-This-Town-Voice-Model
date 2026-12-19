@@ -1,0 +1,17 @@
+{
+  "voice_name": "fixed_voice",
+  "reference_text": "In this town, everybody is gay, except me.",
+  "total_duration_s": 2.847,
+  "sample_rate": 44100,
+  "samples": [
+    {
+      "file": "clean_00.wav",
+      "sample_rate": 44100,
+      "duration_s": 2.847,
+      "rms_db": -14.44,
+      "peak_db": -0.71,
+      "clipping_ratio": 0.0,
+      "original_file": "sample_01.mp3"
+    }
+  ]
+}

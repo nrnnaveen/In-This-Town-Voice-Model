@@ -1,0 +1,20 @@
+# Python
+backend/.venv/
+**/__pycache__/
+*.py[cod]
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# Model weights (download locally via Hugging Face)
+backend/model/
+
+# Generated audio outputs
+outputs/*.wav
+outputs/*.mp3
+!outputs/.gitkeep
+
+# Temp & editor files
+.DS_Store
+*.log

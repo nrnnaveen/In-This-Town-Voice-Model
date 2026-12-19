@@ -1,0 +1,16 @@
+{
+  "name": "fixed_voice",
+  "reference_text": "In this town, everybody is gay, except me.",
+  "shape": [
+    10,
+    55
+  ],
+  "dtype": "uint16",
+  "sample_rate": 44100,
+  "source_audio": "reference_voice.wav",
+  "source_sample_rate": 44100,
+  "source_sha256": "8e440a17d85f6c5305eebd195df0c39429d70482579d83a12b12dce2066aeb12",
+  "model_fingerprint": "audio8-tts-preview-0.1b-int8-v1",
+  "created_at": "2026-12-19T07:40:39.643555+00:00",
+  "source_kind": "onnx_runtime_registration"
+}
